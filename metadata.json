@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SPMB MUTULINGGA",
+  "description": "Sistem Pendaftaran Murid Baru Resmi MTs Muhammadiyah 01 Purbalingga - Cerdas, Digital, Syar'i.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
